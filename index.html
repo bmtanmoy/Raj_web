@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Raj Shamani | Concept Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="demo-bar">Concept demo by Tanmoy. This is not an official website.</div>
+
+    <header class="navbar">
+        <a href="#home" class="logo">Raj<span>Shamani</span></a>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#episodes">Episodes</a>
+            <a href="#follow">Follow</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div>
+                <p class="tag">Entrepreneur · Podcaster · Author</p>
+                <h1>Raj Shamani</h1>
+                <p>Host of <strong>Figuring Out</strong>, a podcast of candid conversations about business, growth and
+                    life.</p>
+                <a href="#episodes" class="btn">Explore Episodes</a>
+            </div>
+            <img src="./image/hero.jpg" alt="Portrait of Raj Shamani" class="hero-img">
+        </section>
+
+        <section class="about reveal" id="about">
+            <img src="./image/about.jpg" alt="Raj Shamani standing" class="about-img">
+            <div>
+                <h2>About</h2>
+                <p>Raj Shamani is an Indian entrepreneur and podcaster. He hosts Figuring Out and is the author of the
+                    book <em>Build, Don't Talk</em>.</p>
+                <p>His guests include business leaders, technology founders and world leaders.</p>
+            </div>
+        </section>
+
+        <section class="episodes reveal" id="episodes">
+            <h2>Featured Episodes</h2>
+
+            <input type="search" id="search" placeholder="Search by guest or topic..." aria-label="Search episodes">
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="tech">Tech &amp; AI</button>
+                <button class="filter" data-filter="world">World Leaders</button>
+            </div>
+
+            <div class="grid">
+                <article class="card" data-category="world">
+                    <img src="./image/macron.jpg" alt="Raj Shamani with Emmanuel Macron" class="thumb-macron">
+                    <div class="card-body">
+                        <h3>Emmanuel Macron</h3>
+                        <p>President of France on India, technology and the future.</p>
+                        <a href="https://youtube.com/playlist?list=PLE0Jo6NF_JYO5-phess8GKafKMtPv3tfZ" target="_blank"
+                            rel="noopener">Watch on YouTube →</a>
+                    </div>
+                </article>
+
+                <article class="card" data-category="tech">
+                    <img src="./image/sam.jpg" alt="Sam Altman episode thumbnail" class="thumb-altman">
+                    <div class="card-body">
+                        <h3>Sam Altman</h3>
+                        <p>OpenAI CEO on AI and the person behind the technology.</p>
+                        <a href="https://youtube.com/playlist?list=PLE0Jo6NF_JYO5-phess8GKafKMtPv3tfZ" target="_blank"
+                            rel="noopener">Watch on YouTube →</a>
+                    </div>
+                </article>
+
+                <article class="card" data-category="tech">
+                    <img src="./image/get.jpg" alt="Bill Gates episode thumbnail">
+                    <div class="card-body">
+                        <h3>Bill Gates</h3>
+                        <p>Microsoft co-founder on India, business opportunities and AI.</p>
+                        <a href="https://youtube.com/playlist?list=PLE0Jo6NF_JYO5-phess8GKafKMtPv3tfZ" target="_blank"
+                            rel="noopener">Watch on YouTube →</a>
+                    </div>
+                </article>
+            </div>
+
+            <p id="no-result" hidden>No episodes found.</p>
+        </section>
+
+        <section class="follow reveal" id="follow">
+            <h2>Follow Raj</h2>
+            <div class="socials">
+                <a href="https://www.instagram.com/rajshamani/" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://www.linkedin.com/in/rajshamani/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://open.spotify.com/show/736rhmW7vilNgkFFo8aDz4" target="_blank"
+                    rel="noopener">Spotify</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Concept demo by Tanmoy. Not affiliated with Raj Shamani.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
